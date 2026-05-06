@@ -1,0 +1,10 @@
+.DS_Store
+.next/
+node_modules/
+.vscode/
+.bevel/
+*.log
+.env
+.env.local
+dist/
+build/
